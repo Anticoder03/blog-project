@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "project": {
+    "name": "blog-api",
+    "productType": null,
+    "stack": []
+  },
+  "sources": {
+    "tokens": [],
+    "components": [],
+    "assets": [],
+    "instructions": []
+  },
+  "design": {
+    "colorMode": "unknown",
+    "colors": {},
+    "typography": {},
+    "spacing": {},
+    "radius": {},
+    "shadows": {},
+    "motion": {},
+    "density": "unknown"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [],
+    "avoid": []
+  },
+  "decisions": [
+    {
+      "name": "Editorial journal UI",
+      "description": "Warm paper palette (#f6f4ef), ink text, terracotta accent (#a9472d), Fraunces serif headings, DM Sans body, thin rules and low-chrome cards. No gradients, glass effects or heavy shadows."
+    }
+  ],
+  "evidence": [],
+  "generatedAt": "2026-12-01T14:21:45.552Z"
+}
